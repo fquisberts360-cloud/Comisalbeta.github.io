@@ -133,7 +133,7 @@ nav a:hover {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(30, 41, 59, 0.734); 
+    background: linear-gradient(135deg, rgba(21, 41, 70, 0.792) 65%, rgba(36, 48, 55, 0.847) 80%);
     z-index: 1;
 }
 
@@ -207,7 +207,7 @@ nav a:hover {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(27, 57, 106, 0.4); 
+    background: rgba(27, 57, 106, 0.416); 
     z-index: 1;
 }
 
@@ -314,10 +314,12 @@ nav a:hover {
 .seccion-tarjetas {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    align-items: center;
     gap: 3rem;
     max-width: 1100px;
     margin: 3rem auto 5rem auto;
     padding: 0 5%;
+    color: #ffffff;
 }
 
 .columna-tarjeta {
@@ -327,23 +329,44 @@ nav a:hover {
 }
 
 .columna-tarjeta h3 {
-    color: var(--primary-blue);
+    color: #1a3256;
     font-size: 1.6rem;
     margin-bottom: 1.5rem;
     font-weight: 600;
 }
 
-.caja-tarjeta {
-    background-color: var(--white);
+.caja-tarjeta1 {
+    background-color: #1a3256;
     box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
     padding: 3rem 2rem;
     border-radius: 8px;
     border: 1px solid #eaeaea;
-    height: 100%;
+    min-height: 460px;
     display: flex;
     align-items: center;
 }
 
+.caja-tarjeta2 {
+    background-color: #1a3256;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
+    padding: 3rem 2rem;
+    border-radius: 8px;
+    border: 1px solid #eaeaea;
+    min-height: 310px;
+    display: flex;
+    align-items: center;
+}
+
+.caja-tarjeta3 {
+    background-color: #1a3256;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
+    padding: 3rem 2rem;
+    border-radius: 8px;
+    border: 1px solid #eaeaea;
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+}
 .caja-tarjeta p {
     color: var(--text-light);
     font-size: 0.95rem;
