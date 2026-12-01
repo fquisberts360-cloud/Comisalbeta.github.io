@@ -133,7 +133,7 @@ nav a:hover {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, rgba(21, 41, 70, 0.792) 65%, rgba(36, 48, 55, 0.847) 80%);
+    background: #1a3256;
     z-index: 1;
 }
 
@@ -337,7 +337,7 @@ nav a:hover {
 
 .caja-tarjeta1 {
     background-color: #1a3256;
-    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.225);
     padding: 3rem 2rem;
     border-radius: 8px;
     border: 1px solid #eaeaea;
@@ -347,8 +347,8 @@ nav a:hover {
 }
 
 .caja-tarjeta2 {
-    background-color: #1a3256;
-    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
+    background-color:   #395d94;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.226);
     padding: 3rem 2rem;
     border-radius: 8px;
     border: 1px solid #eaeaea;
@@ -358,7 +358,7 @@ nav a:hover {
 }
 
 .caja-tarjeta3 {
-    background-color: #1a3256;
+    background-color:#f8f9fa;
     box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
     padding: 3rem 2rem;
     border-radius: 8px;
@@ -366,6 +366,7 @@ nav a:hover {
     min-height: 180px;
     display: flex;
     align-items: center;
+    color: #333333;
 }
 .caja-tarjeta p {
     color: var(--text-light);
