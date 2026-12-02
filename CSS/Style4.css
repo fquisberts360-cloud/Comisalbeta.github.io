@@ -133,7 +133,7 @@ nav a:hover {
     left: 0;
     width: 100%;
     height: 100%;
-    background: #1a3256;
+    background: #395d94;
     z-index: 1;
 }
 
@@ -347,7 +347,7 @@ nav a:hover {
 }
 
 .caja-tarjeta2 {
-    background-color:   #395d94;
+    background-color: #395d94;
     box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.226);
     padding: 3rem 2rem;
     border-radius: 8px;
@@ -358,7 +358,7 @@ nav a:hover {
 }
 
 .caja-tarjeta3 {
-    background-color:#f8f9fa;
+    background-color:#6698e1;
     box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.08);
     padding: 3rem 2rem;
     border-radius: 8px;
@@ -366,7 +366,6 @@ nav a:hover {
     min-height: 180px;
     display: flex;
     align-items: center;
-    color: #333333;
 }
 .caja-tarjeta p {
     color: var(--text-light);
